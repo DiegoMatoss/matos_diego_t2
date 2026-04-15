@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Product catalog on SauceDemo" skipped="0" tests="2" time="2.54" timestamp="2026-04-13 09:19:59"><testcase name="Sort products by price high to low and verify first and last product"/><testcase name="Verify product detail page content"/></testsuite>

@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------
+Test set: edu.pe.cibertec.saucedemo.runners.CucumberTestRunner
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 14.31 s <<< FAILURE! -- in edu.pe.cibertec.saucedemo.runners.CucumberTestRunner
+Shopping cart on SauceDemo.Add two products and verify cart counter and contents -- Time elapsed: 1.335 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+Expected: is "2"
+     but: was ""
+	at net.serenitybdd.screenplay.ErrorTally.throwSummaryExceptionFrom(ErrorTally.java:39)
+	at net.serenitybdd.screenplay.ErrorTally.reportAnyErrors(ErrorTally.java:33)
+	at net.serenitybdd.screenplay.Actor.should(Actor.java:397)
+	at edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)
+	at ✽.the cart icon should display "2"(classpath:features/shooping.feature:11)
+
+Shopping cart on SauceDemo.Remove one product from cart with two products -- Time elapsed: 1.262 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+Expected: is "1"
+     but: was ""
+	at net.serenitybdd.screenplay.ErrorTally.throwSummaryExceptionFrom(ErrorTally.java:39)
+	at net.serenitybdd.screenplay.ErrorTally.reportAnyErrors(ErrorTally.java:33)
+	at net.serenitybdd.screenplay.Actor.should(Actor.java:397)
+	at edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)
+	at ✽.the cart icon should display "1"(classpath:features/shooping.feature:20)
+
+Shopping cart on SauceDemo.Add two products and verify cart counter and contents -- Time elapsed: 1.251 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+Expected: is "2"
+     but: was ""
+	at net.serenitybdd.screenplay.ErrorTally.throwSummaryExceptionFrom(ErrorTally.java:39)
+	at net.serenitybdd.screenplay.ErrorTally.reportAnyErrors(ErrorTally.java:33)
+	at net.serenitybdd.screenplay.Actor.should(Actor.java:397)
+	at edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)
+	at ✽.the cart icon should display "2"(classpath:features/shopping_cart.feature:11)
+
+Shopping cart on SauceDemo.Remove one product from cart with two products -- Time elapsed: 1.252 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+Expected: is "1"
+     but: was ""
+	at net.serenitybdd.screenplay.ErrorTally.throwSummaryExceptionFrom(ErrorTally.java:39)
+	at net.serenitybdd.screenplay.ErrorTally.reportAnyErrors(ErrorTally.java:33)
+	at net.serenitybdd.screenplay.Actor.should(Actor.java:397)
+	at edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)
+	at ✽.the cart icon should display "1"(classpath:features/shopping_cart.feature:20)
+

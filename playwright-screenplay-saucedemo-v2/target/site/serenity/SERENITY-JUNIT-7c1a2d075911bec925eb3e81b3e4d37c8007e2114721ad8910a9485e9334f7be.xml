@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="4" name="Shopping cart on SauceDemo" skipped="0" tests="4" time="5.09" timestamp="2026-04-13 09:20:01"><testcase name="Add two products and verify cart counter and contents"><failure message="&#13;&#10;Expected: is &quot;2&quot;&#13;&#10;     but: was &quot;&quot;" type="java.lang.AssertionError">&#13;
+Expected: is "2"&#13;
+     but: was ""</failure><system-err>&#13;
+Expected: is "2"&#13;
+     but: was ""&#13;
+edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)&#13;
+</system-err></testcase><testcase name="Remove one product from cart with two products"><failure message="&#13;&#10;Expected: is &quot;1&quot;&#13;&#10;     but: was &quot;&quot;" type="java.lang.AssertionError">&#13;
+Expected: is "1"&#13;
+     but: was ""</failure><system-err>&#13;
+Expected: is "1"&#13;
+     but: was ""&#13;
+edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)&#13;
+</system-err></testcase><testcase name="Add two products and verify cart counter and contents"><failure message="&#13;&#10;Expected: is &quot;2&quot;&#13;&#10;     but: was &quot;&quot;" type="java.lang.AssertionError">&#13;
+Expected: is "2"&#13;
+     but: was ""</failure><system-err>&#13;
+Expected: is "2"&#13;
+     but: was ""&#13;
+edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)&#13;
+</system-err></testcase><testcase name="Remove one product from cart with two products"><failure message="&#13;&#10;Expected: is &quot;1&quot;&#13;&#10;     but: was &quot;&quot;" type="java.lang.AssertionError">&#13;
+Expected: is "1"&#13;
+     but: was ""</failure><system-err>&#13;
+Expected: is "1"&#13;
+     but: was ""&#13;
+edu.pe.cibertec.saucedemo.stepdefinitions.CarritoStepDefinitions.cartIconShouldDisplay(CarritoStepDefinitions.java:28)&#13;
+</system-err></testcase></testsuite>
